@@ -1,0 +1,148 @@
+Section 28 CI/CD Integration of Selenium Framework with Jenkins & GitHub
+=========================================================================================
+
+https://rahulshettyacademy.com/dropdownsPractise/
+
+https://rahulshettyacademy.com/angularpractice/
+
+https://rahulshettyacademy.com/AutomationPractice/
+
+https://rahulshettyacademy.com/seleniumPractise/#/
+
+https://the-internet.herokuapp.com/ --> Dynamic Loading
+
+https://the-internet.herokuapp.com/dynamic_loading/1
+
+https://rahulshettyacademy.com/loginpagePractise/
+
+
+https://rahulshettyacademy.com/loginpagePractise/
+
+https://jqueryui.com/droppable/
+
+https://rahulshettyacademy.com/AutomationPractice/ <--
+
+https://rahulshettyacademy.com/seleniumPractise/#/offers
+
+
+https://rahulshettyacademy.com/angularAppdemo
+
+https://chromedevtools.github.io/devtools-protocol/
+
+https://earth.google.com/web/
+
+
+httpbin.org/basic-auth/foo/bar
+Username = foo
+password = bar
+
+
+https://rahulshettyacademy.com/client/#/auth/login <---{Used}
+ab12@yopmail.com
+Abc#1234
+
+cd@yopmail.com
+Cde#1234
+============================================================================================================================
+
+If the class is in the default package (no package declaration), you can extend it directly without an import, but this is not working?
+Ans => Ah, that explains the confusion. In Java, classes in the default package (no package declaration)
+cannot be imported into classes that are in a named package.
+That’s why your extends ExternalClass attempt fails when your subclass is inside a proper package.
+
+
+==============================================================================================================================
+
+212. Configure GitHub acc and push the Selenium Framework into repository
+
+Git command
+============
+
+Create and Switch Immediately:
+==============================
+This is the most frequent use case, as it creates the branch and moves you to it in a single step.
+
+git checkout -b <new-branch-name>
+
+
+Create the Branch (Stay on Current Branch):
+===========================================
+This command creates the new branch but keeps you on your current working branch.
+
+git branch <new-branch-name>
+
+
+Switch to the Newly Created Branch:
+====================================
+If you used the git branch command above, you will need this separate command to move to the new branch.
+git checkout <new-branch-name>
+
+or
+
+git switch <new-branch-name>
+
+
+For staging the files
+======================
+git add .
+
+What it stages
+New and modified files, plus deletions only in the current directory and its subdirectories
+
+Scope of changes
+Limited to the directory where the command is run
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+git add -A
+
+What it stages
+New, modified, and deleted files across the entire repository
+
+Scope of changes
+Global (all tracked paths in the repo)
+
+
+Key points
+===========
+git add . will not stage deletions outside the current directory. If you delete a file in another folder, it won’t be staged.
+
+git add -A (or git add --all) ensures everything is staged, including deletions anywhere in the repo.
+
+Since Git 2.0, git add -A is the recommended way to stage all changes consistently, while git add . is
+more situational if you only want to stage changes in a specific directory.
+
+
+Practical advice
+===============
+Use git add -A when preparing a commit that should reflect the entire repo’s state.
+Use git add . when working in a specific folder and you don’t want to affect files outside it.
+
+
+git add *
+
+What it stages
+New and modified files in the current directory only
+
+Scope of changes
+Does not recurse into subdirectories
+
+Notes
+Uses shell expansion, so hidden files (like .gitignore) are skipped unless explicitly included
+
+Avoid git add * unless you’re deliberately staging only visible files in the current directory — it’s error-prone because of shell expansion quirks.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
